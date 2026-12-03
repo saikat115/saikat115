@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Saikat Das</h1>
+<h1 align="center">👋I'm Saikat Das</h1>
 <h3 align="center">Computer Science & Engineering Student | Aspiring Software Developer</h3>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <br/>
   💻 Interested in Software Development & Problem Solving
   <br/>
-  🌱 Currently Learning Java, MySQL & Algorithms
+  🌱 Currently Learning AI,ML
 </p>
 
 ---
@@ -56,14 +56,7 @@ A web-based ticket booking project.
 
 ## 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/saikat115" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/saikat_gourab" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/saikat_gourab) 
 
 ---
 
@@ -75,28 +68,20 @@ A web-based ticket booking project.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=saikat115&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" />
-  <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=saikat115&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikat115&theme=tokyonight&hide_border=true&layout=compact" />
-</p>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=saikat115&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=saikat115&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=saikat115&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
 
 ## ✍️ Developer Quote
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
-## 🐍 Contribution Snake
+<!-- Snake Game Repo View -->
 
 <p align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
@@ -109,5 +94,5 @@ A web-based ticket booking project.
 </p>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  Thanks for visiting my profile! 
 </p>
