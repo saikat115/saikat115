@@ -22,6 +22,20 @@
 
 ---
 
+## 🌐 Connect With Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/engr.in.progress/) 
+
+---
+
+<!-- Snake Game Repo View -->
+
+<p align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</p>
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Programming Languages
@@ -54,20 +68,6 @@ A web-based ticket booking project.
 
 ---
 
-## 🌐 Connect With Me
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/engr.in.progress/) 
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=saikat115&theme=radical&no-frame=true&no-bg=true&margin-w=4" />
-</p>
-
----
-
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=saikat115&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=saikat115&theme=dark&hide_border=false)<br/>
@@ -80,18 +80,11 @@ A web-based ticket booking project.
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-
-<!-- Snake Game Repo View -->
-
-<p align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=saikat115&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-
-<p align="center">
-  <i>"while(alive) { learn(); grow(); }"</i>
-</p>
+[![](https://visitcount.itsvg.in/api?id=saikat115&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <p align="center">
   Thanks for visiting my profile! 
